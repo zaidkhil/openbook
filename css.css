@@ -1,0 +1,192 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f7f4ee;
+    color: #222222;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+h1,
+h2 {
+    color: #1f3a5f;
+}
+
+.barre-navigation {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #1f3a5f;
+}
+
+.barre-navigation .nav-link:hover,
+.barre-navigation .nav-link:focus {
+    color: #ffa500;
+}
+
+
+.hero {
+    background-color: #1f3a5f;
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 16px;
+}
+
+.hero h1 {
+    color: #ffa500;
+    font-size: 2rem;
+}
+
+
+.btn-orange {
+    background-color: #ffa500;
+    border: 2px solid #ffa500;
+    color: #222222;
+    font-weight: bold;
+}
+
+.btn-orange:hover {
+    background-color: #e69500;
+    border-color: #e69500;
+}
+
+/* ---------- Catégories (Flexbox) ---------- */
+.categories {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.categories .actif {
+    background-color: #1f3a5f;
+    color: #ffffff;
+}
+
+/* ---------- Catalogue (CSS Grid) ---------- */
+.grille-livres {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.livre {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 16px;
+    text-align: center;
+}
+
+.livre:hover {
+    border-color: #ffa500;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.livre img {
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.livre h3 {
+    font-size: 1.1rem;
+}
+
+/* Étiquette placée en haut à gauche de la carte */
+.etiquette {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background-color: #1f3a5f;
+    color: #ffffff;
+    font-size: 0.8rem;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+/* Les boutons restent en bas de chaque carte */
+.actions {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: auto;
+}
+
+/* Classe ajoutée par JavaScript pour cacher un élément */
+.cache {
+    display: none;
+}
+
+/* ---------- Vidéo ---------- */
+.video-demo {
+    width: 100%;
+    max-width: 700px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* ---------- Formulaires ---------- */
+.bloc-formulaire {
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 24px;
+}
+
+.bloc-formulaire input:focus,
+.bloc-formulaire textarea:focus,
+.bloc-formulaire select:focus {
+    border-color: #ffa500;
+}
+
+/* ---------- Pied de page ---------- */
+footer {
+    background-color: #1f3a5f;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 16px;
+    margin-top: 40px;
+}
+
+footer a {
+    color: #ffa500;
+}
+
+/* ---------- Tablette ---------- */
+@media (min-width: 576px) {
+    .grille-livres {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ---------- Ordinateur ---------- */
+@media (min-width: 992px) {
+    .grille-livres {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .hero {
+        padding: 80px 16px;
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+    }
+}

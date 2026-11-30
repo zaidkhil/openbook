@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réservation - OpenBook</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark barre-navigation">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">OpenBook</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="reservation.html">Réservation</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">Inscription / Connexion</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="container my-4">
+            <div class="row justify-content-center">
+                <div class="col-12 col-lg-8">
+                    <h1>Réserver un livre</h1>
+                    <form class="bloc-formulaire" id="form-reservation" novalidate>
+                        <div class="mb-3">
+                            <label for="res-nom" class="form-label">Nom complet</label>
+                            <input type="text" class="form-control" id="res-nom">
+                        </div>
+                        <div class="mb-3">
+                            <label for="res-email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="res-email">
+                        </div>
+                        <div class="mb-3">
+                            <label for="res-livre" class="form-label">Livre</label>
+                            <select class="form-select" id="res-livre">
+                                <option value="">-- Choisir un livre --</option>
+                                <option value="Harry Potter and the Philosopher's Stone">Harry Potter and the Philosopher's Stone</option>
+                                <option value="The Great Gatsby">The Great Gatsby</option>
+                                <option value="1984">1984</option>
+                                <option value="Dune">Dune</option>
+                                <option value="Sapiens: A Brief History of Humankind">Sapiens: A Brief History of Humankind</option>
+                                <option value="Guns, Germs, and Steel">Guns, Germs, and Steel</option>
+                                <option value="A Short History of Nearly Everything">A Short History of Nearly Everything</option>
+                                <option value="Why We Sleep">Why We Sleep</option>
+                                <option value="Diary of a Wimpy Kid">Diary of a Wimpy Kid</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="res-date" class="form-label">Date d'emprunt</label>
+                            <input type="date" class="form-control" id="res-date">
+                        </div>
+                        <div class="mb-3">
+                            <label for="res-duree" class="form-label">Durée (jours)</label>
+                            <input type="number" class="form-control" id="res-duree" min="1" max="30" value="7">
+                        </div>
+                        <p class="cache" id="retour-reservation" role="alert"></p>
+                        <button type="submit" class="btn btn-orange w-100">Réserver</button>
+                    </form>
+                </div>
+            </div>
+
+            <h2>Réservations enregistrées</h2>
+            <input type="text" class="form-control mb-3" id="recherche-reservation" placeholder="Rechercher par nom ou livre..." aria-label="Rechercher une réservation">
+            <div class="table-responsive">
+                <table class="table table-striped bg-white">
+                    <thead>
+                        <tr><th>Nom</th><th>Livre</th><th>Date</th><th>Durée</th><th>Action</th></tr>
+                    </thead>
+                    <tbody id="liste-reservations"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>OpenBook, bibliothèque en ligne</p>
+        <p>Numéro : 20509976 | Email : <a href="mailto:zaid00khil@gmail.com">zaid00khil@gmail.com</a> <a href="mailto:juiniomar55@gmail.com">juiniomar55@gmail.com</a> </p>
+        <p>Créé par : omar et zaid</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

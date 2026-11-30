@@ -1,18 +1,73 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Contact - OpenBook</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="CSS.css">
 </head>
+
 <body>
-    <h1 style="color: orange;">Contactez-moi</h1>
-    <h2>Vous pouvez me joindre via les coordonnées ci-dessous</h2>
-    <hr>
-    <ul>
-        <li>Email: <a href="zaid00khil@gmail.com">zaid00khil@gmail.com</a></li>
-        <li>GitHub: <a href="https://github.com/zaidkhil">https://github.com/zaidkhil</a></li>
-    </ul>
-    <a href="index.html">Retour a l'acceuil</a> 
+    <nav class="navbar navbar-expand-lg navbar-dark barre-navigation">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">OpenBook</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-label="Menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="reservation.html">Réservation</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">Inscription / Connexion</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="container my-4">
+            <div class="row justify-content-center">
+                <div class="col-12 col-lg-7">
+                    <h1>Contactez-nous</h1>
+                    <p>Email : <a href="mailto:zaid00khil@gmail.com">zaid00khil@gmail.com</a><br>
+                        GitHub : <a href="https://github.com/zaidkhil">github.com/zaidkhil</a></p>
+                    <br><p>Email : <a href="mailto:juiniomar55@gmail.com">juiniomar55@gmail.com</a><br>
+                        GitHub : <a href="https://github.com/juiniomar55">github.com/juiniomar55</a></p>
+                    <form class="bloc-formulaire" id="form-contact" novalidate>
+                        <div class="mb-3">
+                            <label for="contact-nom" class="form-label">Nom</label>
+                            <input type="text" class="form-control" id="contact-nom">
+                        </div>
+                        <div class="mb-3">
+                            <label for="contact-email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="contact-email">
+                        </div>
+                        <div class="mb-3">
+                            <label for="contact-sujet" class="form-label">Sujet</label>
+                            <input type="text" class="form-control" id="contact-sujet">
+                        </div>
+                        <div class="mb-3">
+                            <label for="contact-message" class="form-label">Message</label>
+                            <textarea class="form-control" id="contact-message" rows="5"></textarea>
+                        </div>
+                        <p class="cache" id="retour-contact" role="alert"></p>
+                        <button type="submit" class="btn btn-orange w-100">Envoyer</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>OpenBook, bibliothèque en ligne</p>
+        <p>Numéro : 20509976 | Email : <a href="mailto:zaid00khil@gmail.com">zaid00khil@gmail.com</a></p>
+        <p>Créé par : omar et zaid</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
 </body>
+
 </html>
