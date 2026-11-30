@@ -60,7 +60,6 @@ h2 {
     border-color: #e69500;
 }
 
-/* ---------- Catégories (Flexbox) ---------- */
 .categories {
     display: flex;
     flex-wrap: wrap;
@@ -74,7 +73,6 @@ h2 {
     color: #ffffff;
 }
 
-/* ---------- Catalogue (CSS Grid) ---------- */
 .grille-livres {
     display: grid;
     grid-template-columns: 1fr;
@@ -108,7 +106,6 @@ h2 {
     font-size: 1.1rem;
 }
 
-/* Étiquette placée en haut à gauche de la carte */
 .etiquette {
     position: absolute;
     top: 8px;
@@ -120,7 +117,6 @@ h2 {
     border-radius: 4px;
 }
 
-/* Les boutons restent en bas de chaque carte */
 .actions {
     display: flex;
     justify-content: center;
@@ -128,12 +124,10 @@ h2 {
     margin-top: auto;
 }
 
-/* Classe ajoutée par JavaScript pour cacher un élément */
 .cache {
     display: none;
 }
 
-/* ---------- Vidéo ---------- */
 .video-demo {
     width: 100%;
     max-width: 700px;
@@ -141,7 +135,6 @@ h2 {
     margin: 0 auto;
 }
 
-/* ---------- Formulaires ---------- */
 .bloc-formulaire {
     background-color: #ffffff;
     border: 1px solid #dddddd;
@@ -155,8 +148,6 @@ h2 {
 .bloc-formulaire select:focus {
     border-color: #ffa500;
 }
-
-/* ---------- Pied de page ---------- */
 footer {
     background-color: #1f3a5f;
     color: #ffffff;
@@ -169,24 +160,3 @@ footer a {
     color: #ffa500;
 }
 
-/* ---------- Tablette ---------- */
-@media (min-width: 576px) {
-    .grille-livres {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-/* ---------- Ordinateur ---------- */
-@media (min-width: 992px) {
-    .grille-livres {
-        grid-template-columns: repeat(3, 1fr);
-    }
-
-    .hero {
-        padding: 80px 16px;
-    }
-
-    .hero h1 {
-        font-size: 3rem;
-    }
-}
