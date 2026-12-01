@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 function lire(cle) {
     return JSON.parse(localStorage.getItem(cle)) || [];
 }
@@ -28,9 +27,6 @@ function telOk(tel) {
 function aujourdHui() {
     return new Date().toISOString().split("T")[0];
 }
-
-// --- Accueil ---
-
 const livres = document.querySelectorAll(".livre");
 const recherche = document.getElementById("recherche");
 let categorie = "tous";
@@ -88,9 +84,6 @@ if (recherche) {
         });
     });
 }
-
-// --- Contact ---
-
 const formContact = document.getElementById("form-contact");
 
 if (formContact) {
@@ -119,9 +112,6 @@ if (formContact) {
         }
     });
 }
-
-// --- Inscription ---
-
 const formInscription = document.getElementById("form-inscription");
 
 if (formInscription) {
@@ -156,9 +146,6 @@ if (formInscription) {
         }
     });
 }
-
-// --- Connexion ---
-
 const formConnexion = document.getElementById("form-connexion");
 
 function majSession() {
@@ -201,9 +188,6 @@ if (formConnexion) {
 
     majSession();
 }
-
-// --- Réservation ---
-
 const formReservation = document.getElementById("form-reservation");
 
 function afficherReservations() {
@@ -275,7 +259,6 @@ if (formReservation) {
     document.getElementById("recherche-reservation").addEventListener("input", afficherReservations);
     afficherReservations();
 }
-=======
 function lire(cle) {
     return JSON.parse(localStorage.getItem(cle)) || [];
 }
@@ -305,9 +288,6 @@ function telOk(tel) {
 function aujourdHui() {
     return new Date().toISOString().split("T")[0];
 }
-
-// --- Accueil ---
-
 const livres = document.querySelectorAll(".livre");
 const recherche = document.getElementById("recherche");
 let categorie = "tous";
@@ -365,9 +345,6 @@ if (recherche) {
         });
     });
 }
-
-// --- Contact ---
-
 const formContact = document.getElementById("form-contact");
 
 if (formContact) {
@@ -396,9 +373,6 @@ if (formContact) {
         }
     });
 }
-
-// --- Inscription ---
-
 const formInscription = document.getElementById("form-inscription");
 
 if (formInscription) {
@@ -433,9 +407,6 @@ if (formInscription) {
         }
     });
 }
-
-// --- Connexion ---
-
 const formConnexion = document.getElementById("form-connexion");
 
 function majSession() {
@@ -478,9 +449,6 @@ if (formConnexion) {
 
     majSession();
 }
-
-// --- Réservation ---
-
 const formReservation = document.getElementById("form-reservation");
 
 function afficherReservations() {
@@ -552,4 +520,3 @@ if (formReservation) {
     document.getElementById("recherche-reservation").addEventListener("input", afficherReservations);
     afficherReservations();
 }
->>>>>>> 32a6e3b4770d5a2192402cbff21dd78301893539
